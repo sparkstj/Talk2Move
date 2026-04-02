@@ -19,10 +19,12 @@
 ## ✨ Updates
 **[2026-01-06]** Paper release.
 
+**[2026-03-16]** Code released at [https://github.com/amazon-science/talk2move](https://github.com/amazon-science/talk2move).
+
 ## 📆 Todo
 - [x] Release Paper
-- [ ] Release Inference Code and Weights
-- [ ] Release Train Code 
+- [x] Release Inference Code and Weights
+- [x] Release Train Code 
 
 
 ## 📧 Contact Us
